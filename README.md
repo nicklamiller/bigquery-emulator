@@ -172,7 +172,7 @@ If you use a DataFrame as the download destination for the query results,
 You must either disable the BigQueryStorage client with `create_bqstorage_client=False` or
 create a BigQueryStorage client that references the local grpc port (default 9060).
 
-https://cloud.google.com/bigquery/docs/samples/bigquery-query-results-dataframe?hl=en
+https://docs.cloud.google.com/bigquery/docs/python-libraries#standard-sql-query
 
 ```python
 result = client.query(sql).to_dataframe(create_bqstorage_client=False)
